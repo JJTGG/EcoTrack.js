@@ -88,7 +88,7 @@ No license file is present. The repository should not be represented as openly l
 
 ## Repository rename note
 
-The intended repository display/name target is `EcoTrack.js` (from `experiment01.js`). The GitHub integration available during this audit supports repository reads and file commits but does not expose the repository-rename operation. The rename has therefore not been performed. Once the repository is renamed in GitHub, the dynamic `basePath` configuration should derive the new Pages path from `GITHUB_REPOSITORY`; verify the new Pages deployment and published URL afterward.
+After the audit, the repository was renamed successfully in GitHub from `experiment01.js` to `EcoTrack.js`. The repository ID remained unchanged and the default branch remains `main`. The Next.js configuration derives its static-export `basePath` from the `GITHUB_REPOSITORY` environment variable, so the next GitHub Pages deployment should use `/EcoTrack.js/`. A successful post-rename deployment is still required to verify the published URL.
 
 ## Audit limitations
 
