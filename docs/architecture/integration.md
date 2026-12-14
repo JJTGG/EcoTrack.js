@@ -1,7 +1,7 @@
 # EcoTrack frontend architecture and backend integration
 
 **Status:** Target architecture  
-**Repository:** JJTGG/experiment01.js  
+**Repository:** JJTGG/EcoTrack.js  
 **Framework:** Existing Next.js and React application
 
 ## 1. Responsibility
