@@ -67,7 +67,7 @@ Other gaps:
 - No durable user-visible activity history.
 - No loading, API error, retry, or server-validation states.
 - No frontend automated tests.
-- The README contains a malformed GitHub Pages URL and should be corrected as part of a later documentation cleanup.
+- The README contained a malformed GitHub Pages URL at audit time; it was corrected after the audit.
 
 ## License and release status
 
