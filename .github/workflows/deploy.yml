@@ -1,4 +1,4 @@
-name: Deploy EcoTrack Mini to GitHub Pages
+name: Deploy EcoTrack to GitHub Pages
 
 on:
   push:
