@@ -1,7 +1,7 @@
 # EcoTrack frontend implementation roadmap
 
 **Status:** Planned work breakdown  
-**Scope:** JJTGG/experiment01.js
+**Scope:** JJTGG/EcoTrack.js
 
 ## Phase 0 — Baseline
 
