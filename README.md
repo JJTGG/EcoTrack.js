@@ -179,3 +179,7 @@ No license has been declared for this repository yet. A license should be added 
 EcoTrack Mini is a small project exploring how web technologies can support more informed environmental choices.
 
 **Track your activities. Understand your impact. Build toward a greener future.**
+
+## Project documentation
+
+Frontend architecture, backend integration, and the implementation roadmap are maintained in the [docs directory](docs/README.md).
