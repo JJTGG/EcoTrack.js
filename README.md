@@ -1,8 +1,8 @@
-# EcoTrack Mini
+# EcoTrack
 
 **Small choices. Greener future.**
 
-EcoTrack Mini is a minimal web application built with Next.js that lets users record daily activities related to their personal environmental impact.
+EcoTrack is a minimal web application built with Next.js that lets users record daily activities related to their personal environmental impact.
 
 Users can enter their transportation method, household energy consumption, and dietary preference through a simple interface. The application demonstrates how to build a lightweight React application with reusable components, CSS Modules, and GitHub Pages deployment.
 
@@ -18,7 +18,7 @@ Users can enter their transportation method, household energy consumption, and d
 - **CSS Modules:** Keep component styles organized and scoped.
 - **Static Deployment:** Build and publish the application to GitHub Pages using GitHub Actions.
 
-> **Current limitation:** EcoTrack Mini records activity information but does not yet calculate carbon emissions, save submissions permanently, or connect to a database.
+> **Current limitation:** EcoTrack records activity information but does not yet calculate carbon emissions, save submissions permanently, or connect to a database.
 
 ## Technology Stack
 
@@ -36,7 +36,7 @@ Users can enter their transportation method, household energy consumption, and d
 The repository is organized as follows:
 
 ```text
-experiment01/
+EcoTrack.js/
 ├── .github/
 │   └── workflows/
 │       └── deploy.yml
@@ -69,7 +69,7 @@ experiment01/
 
 ### Homepage — `/`
 
-The homepage welcomes visitors, introduces EcoTrack Mini, and provides navigation to the tracking form.
+The homepage welcomes visitors, introduces EcoTrack, and provides navigation to the tracking form.
 
 Implemented in `pages/index.js`.
 
@@ -105,7 +105,7 @@ Submissions are not persisted. Reloading the page resets the form.
 
 ## GitHub Pages Deployment
 
-EcoTrack Mini uses Next.js static export, which generates static website files in the `out/` directory.
+EcoTrack uses Next.js static export, which generates static website files in the `out/` directory.
 
 GitHub Actions performs the build and deployment without requiring a local development environment.
 
@@ -122,13 +122,7 @@ The workflow installs the dependencies, builds the static website, and publishes
 
 ### Published URL
 
-For a repository named `experiment01` owned by `JJTGG`, the expected website URL is:
-
-https://jj tgg.github.io/experiment01/
-
-Remove the space in the URL above when opening it: the correct address is `https://jj tgg.github.io/experiment01/` without the space.
-
-The actual published URL is determined by the GitHub Pages configuration.
+The repository is now named `EcoTrack.js`. Its expected project Pages path is `/EcoTrack.js/`; the published URL must be confirmed from the GitHub Pages deployment environment after the rename.
 
 ## Contributing
 
@@ -176,7 +170,7 @@ No license has been declared for this repository yet. A license should be added 
 
 ## Acknowledgments
 
-EcoTrack Mini is a small project exploring how web technologies can support more informed environmental choices.
+EcoTrack is a small project exploring how web technologies can support more informed environmental choices.
 
 **Track your activities. Understand your impact. Build toward a greener future.**
 
