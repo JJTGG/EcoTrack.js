@@ -1,5 +1,13 @@
 # EcoTrack
 
+> **Web prototype:** captures activity inputs and logs them locally. It does not calculate emissions or persist records. For the separate Python calculation toolkit, see [EcoTrack.py](https://github.com/JJTGG/EcoTrack.py).
+
+[Live project](https://jjtgg.github.io/EcoTrack.js/)
+
+![EcoTrack.js public interface](docs/portfolio/ecotrack.js-portfolio-2026-12-29.jpg)
+
+*Public interface captured 29 December 2026.*
+
 **Small choices. Greener future.**
 
 EcoTrack is a minimal web application built with Next.js that lets users record daily activities related to their personal environmental impact.
